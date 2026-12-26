@@ -43,12 +43,12 @@
     "trend_365",
     "edit_365"
   ],
-  "training_date": "2026-12-25T08:24:57.474076",
-  "training_samples": 4483,
-  "backtest_precision": 0.5195822454308094,
-  "backtest_accuracy": 0.5112160566706021,
+  "training_date": "2026-12-26T08:05:47.730961",
+  "training_samples": 4484,
+  "backtest_precision": 0.5186547556489753,
+  "backtest_accuracy": 0.5101799940985542,
   "data_date_range": {
     "start": "2014-09-17 00:00:00",
-    "end": "2026-12-25 00:00:00"
+    "end": "2026-12-26 00:00:00"
   }
 }
